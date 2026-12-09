@@ -1,20 +1,20 @@
 {
-  "name": "boring_semantic_layer",
-  "package": "boring-semantic-layer",
-  "version": "1.0.0",
-  "title": "مكتبة boring_semantic_layer — مكتبة boring_semantic_layer للغة APL للغة APL",
-  "description": "مكتبة boring_semantic_layer للغة APL. كلمات عربية للغة APL تلف حزمة boring_semantic_layer.",
-  "entry": "boring_semantic_layer_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "boring-semantic-layer"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "boring_semantic_layer"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-boring_semantic_layer"
+ "name": "boring_semantic_layer",
+ "package": "boring-semantic-layer",
+ "version": "1.0.0",
+ "title": "مكتبة boring_semantic_layer للغة APL",
+ "description": "مكتبة boring_semantic_layer للغة APL. كلمات عربية للغة APL تلف حزمة boring_semantic_layer.",
+ "entry": "boring_semantic_layer_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "boring-semantic-layer"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "boring_semantic_layer"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-boring_semantic_layer"
 }
